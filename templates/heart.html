@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Heart Disease Prediction</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+
+body{
+background: linear-gradient(135deg,#bee6e7,#bae1e6);
+min-height:100vh;
+}
+
+.card{
+border-radius:15px;
+background: rgba(244, 227, 214, 0.9);
+backdrop-filter: blur(10px);
+}
+
+footer{
+position:relative;
+bottom:0;
+width:100%;
+}
+
+</style>
+</head>
+
+<body class="bg-light">
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+
+<a class="navbar-brand" href="/">AI Health Predictor</a>
+
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="/diabetes">Diabetes</a></li>
+<li class="nav-item"><a class="nav-link active" href="/heart">Heart</a></li>
+<li class="nav-item"><a class="nav-link" href="/graphs">Analytics</a></li>
+</ul>
+
+</div>
+</nav>
+
+<!-- Main Section -->
+
+<div class="container mt-5">
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h2 class="text-center mb-4">❤️ Heart Disease Prediction</h2>
+
+<p class="text-center text-muted">
+Enter patient health information to predict heart disease risk.
+</p>
+
+<form action="/predict_heart" method="post">
+
+<div class="mb-3">
+<label class="form-label">Age</label>
+<input type="number" name="age" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Cholesterol Level</label>
+<input type="number" name="cholesterol" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Blood Pressure</label>
+<input type="number" name="bloodpressure" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Heart Rate</label>
+<input type="number" name="heartrate" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Diabetes (0 = No, 1 = Yes)</label>
+<input type="number" name="diabetes" class="form-control" required>
+</div>
+
+<div class="d-grid">
+<button type="submit" class="btn btn-danger">Predict Heart Disease</button>
+</div>
+
+</form>
+
+<!-- Prediction Result -->
+
+{% if prediction_text %}
+
+<div class="alert alert-info text-center mt-4">
+
+{% if prediction_text %}
+
+<div class="text-center mt-4">
+
+<h4>{{ prediction_text }}</h4>
+
+{% if "High" in prediction_text %}
+
+<div class="progress mt-3">
+<div class="progress-bar bg-danger" style="width:90%">
+High Risk
+</div>
+</div>
+
+{% else %}
+
+<div class="progress mt-3">
+<div class="progress-bar bg-success" style="width:40%">
+Low Risk
+</div>
+</div>
+
+{% endif %}
+
+</div>
+
+{% endif %}
+
+</div>
+
+{% endif %}
+
+<div class="text-center mt-3">
+<a href="/" class="btn btn-secondary">Back to Dashboard</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+AI Multi-Disease Prediction System | Developed by Aliya
+</footer>
+
+</body>
+
+</html>

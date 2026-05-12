@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Health Analytics</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background: linear-gradient(135deg,#c4c8cc,#ade4e8);
+min-height:100vh;
+}
+
+.card{
+border-radius:15px;
+background: rgba(255,255,255,0.9);
+backdrop-filter: blur(10px);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="/">AI Health Predictor</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="/diabetes">Diabetes</a></li>
+<li class="nav-item"><a class="nav-link" href="/heart">Heart</a></li>
+<li class="nav-item"><a class="nav-link active" href="/graphs">Analytics</a></li>
+
+</ul>
+
+</div>
+
+</nav>
+
+<!-- Main Section -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4 text-dark">📊 Health Data Analytics</h2>
+
+<p class="text-center text-muted">
+Visual insights from the health dataset used for AI prediction
+</p>
+
+<div class="row mt-4">
+
+<!-- Diabetes Graph -->
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h4 class="text-center">Diabetes Outcome Distribution</h4>
+
+<img src="{{ url_for('static', filename='diabetes_graph.png') }}" class="img-fluid">
+
+</div>
+
+</div>
+
+<!-- Age Graph -->
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h4 class="text-center">Age Distribution</h4>
+
+<img src="{{ url_for('static', filename='age_graph.png') }}" class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Insights -->
+
+<div class="card shadow p-4 mt-5">
+
+<h4 class="text-center">Health Insights</h4>
+
+<ul>
+
+<li>Higher glucose levels increase diabetes risk.</li>
+<li>Maintaining healthy BMI helps reduce disease risk.</li>
+<li>Regular exercise improves heart health.</li>
+<li>Monitoring cholesterol helps prevent cardiovascular disease.</li>
+
+</ul>
+
+</div>
+
+<div class="text-center mt-4">
+
+<a href="/" class="btn btn-secondary">Back to Dashboard</a>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+AI Multi-Disease Prediction System | Developed by Aliya
+</footer>
+
+</body>
+
+</html>

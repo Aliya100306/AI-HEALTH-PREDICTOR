@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Diabetes Prediction</h2>
+
+<form action="/predict_diabetes" method="post">
+
+Pregnancies:<br>
+<input type="number" name="pregnancies"><br><br>
+
+Glucose:<br>
+<input type="number" name="glucose"><br><br>
+
+Blood Pressure:<br>
+<input type="number" name="bloodpressure"><br><br>
+
+BMI:<br>
+<input type="number" step="any" name="bmi"><br><br>
+
+Age:<br>
+<input type="number" name="age"><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>

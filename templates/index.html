@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AI Multi Disease Prediction System</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background: linear-gradient(135deg,#dab0b0,#bdaacf);
+min-height:100vh;
+color:white;
+}
+
+.card{
+border:none;
+border-radius:15px;
+transition: transform 0.5s, box-shadow 0.5s;
+background:white;
+color:black;
+}
+
+.card:hover{
+transform: translateY(-15px) scale(1.05);
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+footer{
+position:relative;
+bottom:0;
+width:100%;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+
+<a class="navbar-brand" href="/">AI Health Predictor</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/diabetes">Diabetes</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/heart">Heart</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/graphs">Analytics</a>
+</li>
+
+</ul>
+
+</div>
+</nav>
+
+<!-- Dashboard -->
+
+<div class="container text-center mt-5">
+
+<h1 class="mb-4">AI Multi-Disease Prediction System</h1>
+
+<p class="lead">Predict health risks using Machine Learning</p>
+
+<div class="row mt-5">
+
+<!-- Diabetes Card -->
+
+<div class="col-md-4">
+<div class="card shadow p-4">
+<h3>🩸 Diabetes Prediction</h3>
+<p>Predict diabetes risk using medical data.</p>
+<a href="/diabetes" class="btn btn-primary">Check Diabetes</a>
+</div>
+</div>
+
+<!-- Heart Card -->
+
+<div class="col-md-4">
+<div class="card shadow p-4">
+<h3>❤️ Heart Disease</h3>
+<p>Predict heart disease risk using health parameters.</p>
+<a href="/heart" class="btn btn-danger">Check Heart</a>
+</div>
+</div>
+
+<!-- Analytics Card -->
+
+<div class="col-md-4">
+<div class="card shadow p-4">
+<h3>📊 Health Analytics</h3>
+<p>View data visualization and insights.</p>
+<a href="/graphs" class="btn btn-success">View Analytics</a>
+</div>
+</div>
+
+</div>
+
+<!-- Health Tips -->
+
+<div class="mt-5">
+
+<div class="alert alert-light text-dark">
+
+<h4>Health Tips</h4>
+
+✔ Exercise regularly<br>
+✔ Maintain healthy BMI<br>
+✔ Reduce sugar intake<br>
+✔ Monitor blood pressure
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+AI Multi-Disease Prediction System | Developed by Aliya
+</footer>
+
+</body>
+
+</html>
